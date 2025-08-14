@@ -112,5 +112,60 @@ span {
     position: relative;
 }
 
+.main-area {
+  position: relative;    
+   min-height: 100px;     
+  padding-bottom: 40px;  
+}
+
+.bottom-dock {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 604px;
+  height: 41px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  box-shadow: 0 -1px 5px rgba(0,0,0,0.07);
+  border-radius: 8px;
+  z-index: 10;
+}
+.dock-btn {
+  position: relative;
+  margin: 0 5px;
+  padding: 6px 12px;
+  background: #f6f6fa;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.dock-btn .icon {
+  font-size: 20px;
+}
+.dock-btn::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 50%;
+  bottom: 120%;
+  transform: translateX(-50%);
+  background: #444;
+  color: #fff;
+  padding: 3px 11px;
+  border-radius: 5px;
+  font-size: 13px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  z-index: 999;
+}
+.dock-btn:hover::after,
+.dock-btn:focus::after {
+  opacity: 1;
+}
 
 
