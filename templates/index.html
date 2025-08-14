@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container"> <!-- conatins leftpanel, main content and rightpanel -->
+        <aside class="left-panel">
+    <div >Logo</div>
+    <div > 
+        <select style="background-color:#1680e1";>
+            <option style="width: 70px; height: 19px;">Untitled</option>
+        </select>
+    </div>
+
+<!-- horizontal line(lighter shade) -->
+<hr style="border: 0; border-top: 1px solid #eee; margin: 12px 0;">
+
+<div style="display: flex; align-items: center; width:267px; height:10px;">
+  <button style="width:40px; height:15px; margin-right:8px; font-size: small;">Edit</button>
+  <button style="width:88px; height:24px; margin-right:8px; font-size: small;">Convert</button>
+  <button style="width:71px; height:24px; font-size: small;">E-Sign</button>
+</div>
+
+<hr style="border: 0; border-top: 1px solid #eee; margin: 12px 0;">
+
+    <div style="background-color:#1680e1; width: 90px; height: 28px;">Modify Page</div>
+     <nav>
+        <a href="#" title="Rotate"><img src="/static/images/rotate.png" alt="Rotate"></a>
+        <a href="#" title="Crop"><img src="/static/images/crop.png" alt="Crop"></a>
+        <a href="#" title="Delete"><img src="/static/images/delete.png" alt="Delete"></a>
+        <a href="#" title="Extract"><img src="/static/images/extract.png" alt="Extract"></a>
+        <a href="#" title="Rearrange"><img src="/static/images/rearrange.png" alt="Rearrange"></a>   
+    </nav>
+    
+<hr style="border: 0; border-top: 1px solid #eee; margin: 12px 0;">
+
+    
+   <div style="background-color: #1680e1; width: 90px; height: 28px; border: none;">Add Content</div>
+    <div class="add-option">
+      <label class="custome-file-uplod" for="textInput">
+      <img src="/static/images/text.png" alt="Text Icon">Text
+      </label>
+      <!-- <textarea id="textInput" ></textarea> -->
+    </div>
+
+    <div class="add-option">
+        <label for="imageFile" class="custome-file-uplod">
+            <img src="/static/images/image.png" alt="Image Icon">
+        </label>
+        <input type="file" id="imageFile" accept="image/png, image/jpeg, image/gif" style="display: none;"> 
+        <span id="imageFileName"></span>
+    </div>
+
+    <div class="add-option">
+        <label class="custome-file-uplod" for="headerInput">
+            <img src="/static/images/headerfooter.png" alt="Header and Footer Icon">
+        </label>
+        <!-- <input type="text" id = "headerInput" placeholder="Enter header text">
+        <input type="text" id="footerInput" placeholder="Enter footer text"> -->
+    </div>
+    
+    <div class="add-option">
+    <label for="watermarkFile" class="custom-file-upload">
+      <img src="/static/images/watermark.png" alt="Watermark Icon"> Watermark
+    </label>
+    <input type="file" id="watermarkFile" style="display:none;">
+    <span id="watermarkFileName"></span>
+  </div>
+
+  <div class="add-option">
+    <label for="linkFile" class="custom-file-upload">
+      <img src="/static/images/link.png" alt="Link Icon"> Link
+    </label>
+    <input type="file" id="linkFile" style="display:none;">
+    <span id="linkFileName"></span>
+  </div>
+
+  <div class="add-option">
+    <label for="buttonFile" class="custom-file-upload">
+      <img src="/static/images/button.png" alt="Button Icon"> Button
+    </label>
+    <input type="file" id="buttonFile" style="display:none;">
+    <span id="buttonFileName"></span>
+  </div>  
+
+  <div class="add-option">
+    <label for="backgroundFile" class="custom-file-upload">
+      <img src="/static/images/background.png" alt="Background Icon"> Background
+    </label>
+    <input type="file" id="backgroundFile" style="display:none;">
+    <span id="backgroundFileName"></span>
+  </div>
+
+  <div class="add-option">
+  <label for="soundFile" class="custom-file-upload">
+    <img src="/static/images/sound.png" alt="Sound Icon"> Sound
+  </label>
+  <input type="file" id="soundFile" accept="audio/*" style="display:none;">
+  <span id="soundFileName"></span>
+</div>
+
+<div class="add-option">
+    <label for="attachFile" class="custom-file-upload">
+      <img src="/static/images/attach.png" alt="Attach Icon"> Attach File
+    </label>
+    <input type="file" id="attachFile" style="display:none;">
+    <span id="attachFileName"></span>
+  </div>
+
+  <div class="add-option">
+  <label for="videoFile" class="custom-file-upload">
+    <img src="/static/images/video.png" alt="Video Icon"> Video
+  </label>
+  <input type="file" id="videoFile" accept="video/*" style="display:none;">
+  <span id="videoFileName"></span>
+</div>
+</aside>
+    
+
+<main class="main-area" id="mainArea">Main Content Area</main>
+        
+<aside class="right-panel">Rightside</aside>
+
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>

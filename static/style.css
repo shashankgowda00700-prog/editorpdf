@@ -1,0 +1,116 @@
+.container {
+    display: flex;   
+     height: 100vh;       
+    min-height: 0;        
+  }
+  .left-panel {
+    width: 344px; 
+    height: 800px; 
+    background-color:#FFFFFF;
+    
+
+  }
+  .main-area {
+    flex: 1; 
+    background-color: #EEEEEE;  
+    min-width: 0;
+    overflow-y: auto;
+    padding: 20px 0;
+
+  }
+  .right-panel {
+    width: 344px; 
+    height: 1024px; 
+    background-color: #FFFFFF;
+    
+  }
+
+  /* .container {
+  display: flex;
+  height: 100vh;          
+  min-height: 0;
+}
+
+.left-panel, .right-panel {
+  width: 344px;
+  background: #fff;
+  padding: 16px 10px;
+  box-sizing: border-box;
+  min-height: 0;          
+   overflow-y: auto;     Prevent any vertical scroll 
+  height: 100vh;          Force panel to fit screen 
+}
+
+.main-area {
+  flex: 1;
+  background: #EEEEEE;
+  padding: 24px;
+  box-sizing: border-box;
+  height: 100vh;
+  min-height: 0;
+  overflow-y: auto;       Only middle area scrolls if needed 
+} */
+
+
+
+  button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 24px; 
+}
+
+.add-option {
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  /* border-radius: 4px; */
+  /* background: #f9f9f9; */
+  width: 100%;
+  /* transition: background 0.2s; */
+}
+/*.add-option:hover {
+   background: #e9e9e9; 
+}*/
+.custom-file-upload {
+  /* border: 1px solid #ccc; */
+  /* display: inline-block; */
+  padding: 6px 16px;
+  cursor: pointer;
+  /* background: #f5f5f5; */
+  /* border-radius: 4px; */
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.custom-file-upload img {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+textarea,
+input[type="text"] {
+  margin: 8px 4px 0 0;
+  padding: 4px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+  width: 260px;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+span {
+  margin-left: 8px;
+  font-size: 0.94em;
+  color: #333;
+}
+
+.pdf-page {
+    background: white;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+    margin: 20px auto;
+    position: relative;
+}
+
+
+
